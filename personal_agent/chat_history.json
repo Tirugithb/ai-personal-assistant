@@ -1,0 +1,12 @@
+[
+  [
+    {
+      "role": "user",
+      "content": "send email"
+    },
+    {
+      "role": "assistant",
+      "content": "{\n  \"status\": \"error\",\n  \"message\": \"Script not found: send_email.py\"\n}"
+    }
+  ]
+]
